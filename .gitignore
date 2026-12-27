@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+arcade_save.json
+arcade_settings.json
+assets/portraits/
+AINCRAD-Beta.exe

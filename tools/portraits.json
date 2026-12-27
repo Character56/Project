@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "source": "https://www.kuroshiroya.com/2020/02/02.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipxoOyHmTLaZUlkQbk-qife3XTRhTgwch6AEQGF1n_gnCIeD9JV0mD_21LQV9CLXO6G-Gyb36CjoZ-pXNCnpaJxDjKE8OfgHG2MvfcKH87tiTdZe9Qx4SPPuQ_3YZVEDjuPDuuSVVohmw/s1600/adventurer02-01.png",
+    "sha256": "e1a7a0f7049e5544db2572f5bac646a8aad1ef2af057f3d2bf266cc12fdc7de2"
+  },
+  "warden": {
+    "source": "https://www.kuroshiroya.com/2020/06/warrior02.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcaqO7RYay639d9hCKPTBdROsZahCcxxqZWLW1A9Ng7Rq10pwGD1aLix8zg-aOAHlSCcsuBA_V_9k4NfRNovYFrNuHEC9c2aQ89gE019J-GAeBaf0na5valOdGd3AIWhSSRD8XnYFwloA/s1600/warrior02-01.png",
+    "sha256": "aee749c36f8cdcc0f52cba60a199fa86fdd35f7cd7d0f87a6eeec034ccbfdb0c"
+  },
+  "duelist": {
+    "source": "https://www.kuroshiroya.com/2020/09/thief02.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZap6VhPTuJoxz7Wz9UCh0EizRcxu_lPGEkNu1YF1INODKPus1Gt50x2nBgU0i67TuxuRnIKriIwAnHTir6BGiRmMwFsEdy4TbphWfSZVUKjmrMAphetbHFul2xupDyCu7ccAFBiqMur8/s600/thief02-01.png",
+    "sha256": "0c1bb15709a743b62079bbd3e9345a6993ed74fd2c18d83d29d0518444987f7e"
+  },
+  "kai": {
+    "source": "https://www.kuroshiroya.com/2020/06/monk02.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsYqIOlALh5rt90NpYTzARAmn1bDKabgo1z8Mls-sWvQbCqR4DxqK1O7DzooVyMyUpPQAxGS1canIN3-4pk9CocR8SLBbAqI1zKMDrf7bC5orkSITVt5qY6P-Ce-iXFCeS7nFzJsL4eYg/s1600/monk02-01.png",
+    "sha256": "6f50abbfb654f10381f1b8aeaecfb5173f634aa0978add1f3b215044e32fae80"
+  },
+  "mira": {
+    "source": "https://www.kuroshiroya.com/2023/10/villager1.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO2OYptXO1_4ifWMng4OqDMgTNJln1tRgWrztqY297reuYacsU76FAcPBkXBlpV_sBSpmT-BRXbs7pAuuE5ZiHVpncTluFCjBkowPvQpfZXdvEIl7Z1YaoHpeSNoTh675ENob5GQnbyWLex174dtaK5irXkyj3GtvfxqdouptM6Lq25QUhbsFf6Y0a_iY/s917/%E6%9D%91%E4%BA%BA1_1.png",
+    "sha256": "55960259d2cfe708d089332390caeccc3516bc467666266c4494e59c96fd5596"
+  },
+  "orn": {
+    "source": "https://www.kuroshiroya.com/2023/11/villager2.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOUKnNHf0sHVvFyqyq5FWCqmkuoEakLOm6VS8IseGTWuAD5tITT1BGng65ekAhw3In617ApBaGREYpf8LtXYVdSra3TEIirVObKQ2LOX0J01c49XQW_VaGUk6EYmd3peqqc-O4ea0XtAbkZxpA0mcSrACxioWIhzVA_u5D5aqeyM7fZ_UPYQbpgfYSYQ8/s917/%E6%9D%91%E4%BA%BA2_1.png",
+    "sha256": "f8162041cdd0b71cbcc7645269f3957998c8109ddb88b46be32485eacc1d4c48"
+  },
+  "traveler": {
+    "source": "https://www.kuroshiroya.com/2024/02/priest.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixlJD71OmSaNtFz0cTXbpZCVgRxH2sW_PEsyi6unfQGOWk-u9KOkoQ5NTqCzGVOaou14cGQ5JkwMPp1bZs_iyJzMlxnrbbWEsoDWI7PSwbMpZUwWqAx-b7HlT5jS17Kk9gMv4sU8KxG446zrfEg1j1P0D5NfOkAzGinQ4cRtmvyrVdmV_1iCD-cO6lFU8/s917/%E7%A5%9E%E7%88%B61.png",
+    "sha256": "f46cfb8e9745ee4e759abb33f1a9b5190063ed72e44d9b128b50d732df7c2d2f"
+  }
+}
